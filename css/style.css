@@ -1,0 +1,535 @@
+body {
+    margin: 0;
+    background-color: white; 
+}
+
+.highlight {
+    color: rgb(243, 130, 55);
+}
+
+.homepage {
+    margin-left: 30%;
+    margin-top: -9%;
+    color: rgb(243, 130, 55);
+}
+
+.fa-house {
+    margin-left: 10%;
+    margin-top: 8%;
+    color: rgb(243, 130, 55);
+}
+
+.layout {
+    margin-left: 30%;
+    margin-top: -9%;
+}
+
+.fa-bars {
+    margin-left: 10%;
+    margin-top: 5%;
+}
+
+.my-order {
+    margin-left: 30%;
+    margin-top: -9%;
+}
+
+.units {
+    margin-left: 22%;
+    margin-top: -5%;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: smaller;
+}
+
+.circle {
+    width: 12%;
+    height: 3vh;
+    background-color: rgb(243, 130, 55);
+    border-radius: 1rem;
+    margin-left: 75%;
+    margin-top: -16%;
+    justify-content: center;
+}
+
+.fa-bookmark {
+    margin-left: 10%;
+    margin-top: 5%;
+}
+
+.his {
+    margin-left: 30%;
+    margin-top: -10%;
+}
+
+.fa-book {
+    margin-left: 10%;
+    margin-top: 10%;
+}
+
+.contacts {
+    margin-left: 30%;
+    margin-top: -9%;
+}
+
+.fa-address-book {
+    margin-left: 10%;
+    margin-top: 5%;
+}
+
+.tools {
+    margin-left: 30%;
+    margin-top: -9%;
+}
+
+.fa-gear {
+    margin-left: 10%;
+    margin-top: 5%;
+}
+
+.shelter {
+    margin-left: 30%;
+    margin-top: -9%;
+}
+
+.fa-shop {
+    margin-left: 10%;
+    margin-top: 5%;
+}
+
+.logout {
+    margin-left: 30%;
+    margin-top: -10%;
+}
+
+.fa-right-from-bracket {
+    margin-left: 10%;
+    margin-top: 25%;
+}
+
+.left-sidebar-container {
+    width: 15%;
+    height: 100vh;
+    padding: 10px;
+    background-color: white;
+    box-shadow: 0 2px 5px grey;
+}
+
+.header-container {
+    text-align: center;
+    font-size: 30px;
+}
+
+.main-container {
+    width: 58%;
+    height: 100vh;
+    padding: 10px;
+    background-color: white;                                                                      
+    box-shadow: 0 2px 5px grey;
+    position: absolute;
+    top: 0%;
+    left: 16.5%
+}
+
+.search {
+    margin: 1rem;
+    padding: 13px;
+    margin-top: -20px;
+    border: none;
+    border-radius: 1rem;
+    width: 40%;
+    background-color: lightgrey;
+    border-color: lightslategray;
+}
+
+.filter-box {
+    background-color: rgb(243, 130, 55);
+    color: white;
+    width: 15%;
+    border-radius: 1rem;
+    padding: 15px;
+    font-weight: bold;
+    border: none;
+}
+
+.coffee-box {
+    background-color: rgb(243, 130, 55);
+    color: white;
+    width: 15%;
+    border-radius: 1rem;
+    margin: 1rem;
+    margin-top: auto;
+    padding: 15px;
+    border: none;
+}
+
+.non-coffee-box {
+    background-color: lightgrey;
+    color: black;
+    width: 15%;
+    border-radius: 1rem;
+    padding: 15px;
+    border: none;
+}
+
+.food-box {
+    background-color: lightgrey;
+    color: black;
+    width: 15%;
+    border-radius: 1rem;
+    padding: 15px;
+    border: none;
+}
+
+.snack-box {
+    background-color: lightgrey;
+    color: black;
+    width: 15%;
+    border-radius: 1rem;
+    padding: 15px;
+    border: none;
+}
+
+.dessert-box {
+    background-color: lightgrey;
+    color: black;
+    width: 15%;
+    border-radius: 1rem;
+    padding: 15px;
+    border: none;
+}
+
+h3  {
+    margin: 1rem;
+    margin-top: -1%;
+}
+
+ul {
+    list-style: none;
+    padding: 40px;
+}
+
+.coffee-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, max-content));
+    gap: 65px;
+}
+
+.coffee-list-item {
+    background-color: white;
+    display: flex;
+    padding: 6px;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px lightgray;
+    gap: 15px;
+    flex: 0 0 350px;
+    margin-left: -4%;
+    margin-top: -15%;
+}
+
+.image-container {
+    width: 120px;
+    height: 150px;
+    background-color: white;
+    box-shadow: 0 2px 5px lightgray;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.coffee-qty-btn-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 0px;
+    margin-top: 5%;
+}
+
+.tres {
+    font-family: serif;
+}
+
+.number {
+    font-family: serif;
+}
+
+.three {
+    font-family: serif;
+}
+
+.coffee-qty-btn-container button {
+    border: 1px solid #ddd;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: white;
+}
+
+.num {
+    font-family: serif;
+}
+
+.coffee-description-container {
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.coffee-description-container button {
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    background-color: white;
+}
+
+.coffee-description-wrapper {
+    padding-right: 15px;
+}
+
+.add-to-cart-container {
+    padding: 10px 0px;
+}
+
+.add-to-cart-btn {
+    display: block;
+    border: 1px solid #ddd;
+    width: 100%;
+    border-radius: 50px;
+    padding: 15px 0;
+    background-color: white !important;
+    color: rgb(243, 130, 55);                                                                                                                                                                                  
+    justify-content: center;
+}
+
+.cappuccino {
+    margin-left: 2px;
+    margin-top: 0%;
+    margin-bottom: 0%
+}
+
+.coffee-price {
+    color: rgb(243, 130, 55);
+    font-family: serif;
+}  
+
+.product-description {
+    color: grey;
+}
+
+.right-sidebar-container {
+    padding: 10px;
+    width: 40%;
+    height: 100vh;
+    margin-left: 100%;
+    position: absolute;
+    background-color: white;
+    box-shadow: 0 2px 5px grey;
+    top: 0%;
+    left: 0%;
+}
+
+.profile-container {
+    position: absolute;
+    top: 0;
+}
+
+.profile-details {
+    text-align: left;
+    width: 50%;
+}
+
+.ceo {
+    text-align: left;
+    width: 50%;
+    position: absolute;
+    top: -1%;
+    margin-left: 20%;
+}
+
+.company-details {
+    color: lightslategray;
+    float: left;
+    width: 50%;
+    margin-left: 43%;
+    margin-top: 10%;
+}
+
+.fa-ellipsis-vertical {
+    float: right;
+    margin-right: 1.5rem;
+    margin-top: 1%;
+    color: grey;
+}
+
+.order-no {
+    text-align: right;
+    font-family: serif;
+    margin-top: -12%;
+    margin-right: 8%;
+    color: lightslategray;
+}
+
+.cart-options {
+    margin-top: -5%;
+}
+
+.del-v {
+    border: 1px solid #ddd;
+    width: 90px;
+    height: 30px;
+    margin-left: 5%;
+    border-radius: 1rem;
+    background-color: white;
+}
+
+.dine {
+    border: 1px solid #ddd;
+    width: 90px;
+    height: 30px;
+    border-radius: 1rem;
+    background-color: white;
+}
+
+.takeaway {
+    border: 1px solid #ddd;
+    width: 90px;
+    height: 30px;
+    border-radius: 1rem;
+    background-color: white;
+}
+
+.image-container-ii {
+    width: 120px;
+    height: 120px;
+    background-color: white;
+    box-shadow: 0 2px 5px lightgray;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: -10%;
+    margin-top: -15%;
+}
+
+.cappuccino-ii {
+    text-align: right;                 
+    margin-top: -50%;
+    margin-right: 15%;
+}
+
+.product-description-ii {
+    text-align: right;
+    font-family: serif;
+    color: grey;
+    margin-top: -2%;
+    margin-right: 19%;
+}
+
+.product-price-i {
+    text-align: right;
+    font-family: serif;
+    margin-top: 16%;
+    margin-right: 33%;
+}
+
+.qty {
+    font-family: serif;
+}
+
+.coffee-qty-btn-container-ii {
+    float: right;
+    margin-top: -18%;
+    margin-right: -5%;
+}
+
+.minus {
+    border: 1px solid #ddd;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: white;
+}
+
+.plus {
+    border: 1px solid #ddd;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: white;
+}
+
+.latte-container {
+    margin-top: 30%;
+}
+
+.product-description-iii {
+    color: grey;
+    margin-left: 45%;
+    font-family: serif;
+}
+
+.iii {
+    font-family: serif;
+}
+
+.selected-items {
+    color: grey;
+    margin-top: 20%;
+    margin-left: -10%;
+}
+
+.selected-items-price {
+    text-align: right;
+    margin-top: -15%;
+    margin-right: -3%;
+    font-family: serif;
+}
+
+.discount {
+    color: grey;
+    margin-left: -10%;
+}
+
+.discount-price {
+    text-align: right;
+    margin-top: -15%;
+    margin-right: -3%;
+    font-family: serif;
+}
+
+.sum-total {
+    color: grey;
+    margin-left: -10%;
+}
+
+.total-price {
+    text-align: right;
+    font-family: serif;
+    color: rgb(243, 130, 55);
+    margin-top: -15%;
+    margin-right: -3%;
+}
+
+.place-order-btn {
+    display: block;
+    border: 1px solid #ddd;
+    width: 100%;
+    border-radius: 50px;
+    padding: 15px 0;
+    background-color: rgb(243, 130, 55) !important;
+    color: white;                                                                                                                                                                                  
+    justify-content: center;
+    margin-top: 5%;
+}
+
+
+
+
+
+
+
+
+
